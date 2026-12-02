@@ -3,8 +3,8 @@
 这是一个单文件静态页面，用来介绍 Eternal Network 的线路、套餐、客户端和支持渠道。页面默认使用白色主题，可切换黑夜模式；不展示任何客户端下载直链，客户端入口统一指向官网。
 
 - 在线页面：<https://eternalnetwork-release.github.io/>
-- 注册、购买与客户端入口：<https://etcloud.top/#/register?code=QkfuWy3i>
-- 备用入口：<https://edu.artyun.top/#/register?code=QkfuWy3i> · <https://9d4b878b9d8e2b31.cdn.jiashule.com/#/register?code=QkfuWy3i>
+- 注册、购买与客户端入口：<https://airport.trade/etcloud>
+- 官网智能测速入口：<https://airport.trade/etcloud/official>
 - Telegram 群组：<https://t.me/Etcloud>
 - 页面文件：[`index.html`](./index.html)
 
