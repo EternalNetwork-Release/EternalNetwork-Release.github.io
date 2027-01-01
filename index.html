@@ -179,7 +179,16 @@
       <aside class="promotion" aria-label="元旦优惠">
         <strong>元旦优惠 · 8.5 折</strong>
         <span>优惠码 <code>happy0101</code></span>
-        <span>适用套餐、付款周期及优惠金额以结算页为准。</span>
+        <span>全部五档套餐可用，仅限季付、半年付和年付。</span>
+        <span>北京时间 <time datetime="2027-01-04T23:21:19+08:00">1 月 4 日 23:21:19</time> 截止</span>
+        <script>
+          {
+            const offer = document.currentScript.parentElement;
+            const remaining = Date.parse(offer.querySelector('time').dateTime) - Date.now();
+            if (remaining <= 0) offer.remove();
+            else setTimeout(() => offer.remove(), remaining);
+          }
+        </script>
       </aside>
       <h1><span class="hero-title">低价 IEPL 专线机场</span><span style="font-weight:300">小众机场，低延迟高稳定。</span></h1>
       <p class="lede">Eternal Network 提供 IEPL 专线、流媒体访问、桌面与移动端客户端，以及 OpenWrt 路由支持。iOS 用户可按文档使用 Nextin。遇到问题，有工单、使用文档和 Telegram 群聊可以直接问群主、管理员或群友。</p>
